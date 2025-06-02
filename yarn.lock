@@ -5157,59 +5157,48 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@redis/bloom@npm:1.2.0":
-  version: 1.2.0
-  resolution: "@redis/bloom@npm:1.2.0"
+"@redis/bloom@npm:5.1.1":
+  version: 5.1.1
+  resolution: "@redis/bloom@npm:5.1.1"
   peerDependencies:
-    "@redis/client": ^1.0.0
-  checksum: 8c214227287d6b278109098bca00afc601cf84f7da9c6c24f4fa7d3854b946170e5893aa86ed607ba017a4198231d570541c79931b98b6d50b262971022d1d6c
+    "@redis/client": ^5.1.1
+  checksum: acf551ecd96a46c4635621784faff57144f6c87827ead5d1f5b6d3d96a1a4ee2bd97878289debb0fcdcf02ce6e2422598870ca7efa5a7e8da82325a52999bbb9
   languageName: node
   linkType: hard
 
-"@redis/client@npm:1.5.17":
-  version: 1.5.17
-  resolution: "@redis/client@npm:1.5.17"
+"@redis/client@npm:5.1.1":
+  version: 5.1.1
+  resolution: "@redis/client@npm:5.1.1"
   dependencies:
     cluster-key-slot: 1.1.2
-    generic-pool: 3.9.0
-    yallist: 4.0.0
-  checksum: 6efb74d4dfef19940f9ea90cf52def66cce692581ab601a95eb7e8b430e2c69927b22c929f02bbdbb47de07bfef2de409f6ce4fa6723a7784dc4be01548681b4
+  checksum: 5d31776707edc88815d46ab19b76c39458d4747e7a4ae8fe72df67691415fa8e38f70272c250b9c3374c2d371555f22908bf32535cb087d21bbcfb8d9f0f52e2
   languageName: node
   linkType: hard
 
-"@redis/graph@npm:1.1.1":
-  version: 1.1.1
-  resolution: "@redis/graph@npm:1.1.1"
+"@redis/json@npm:5.1.1":
+  version: 5.1.1
+  resolution: "@redis/json@npm:5.1.1"
   peerDependencies:
-    "@redis/client": ^1.0.0
-  checksum: caf9b9a3ff82a08ae543c356a3fed548399ae79aba5ed08ce6cf1b522b955eb5cee4406b0ed0c6899345f8fbc06dfd6cd51304ae8422c3ebbc468f53294dc509
+    "@redis/client": ^5.1.1
+  checksum: 4dd9fa324db161d0a9ba42226385edb893b9eeb92959b50c3b11a1db651eeffc01219046f2b7620ecccb1e4146b31aa516c1de9cb29b9286e94f55ea0789e34c
   languageName: node
   linkType: hard
 
-"@redis/json@npm:1.0.6":
-  version: 1.0.6
-  resolution: "@redis/json@npm:1.0.6"
+"@redis/search@npm:5.1.1":
+  version: 5.1.1
+  resolution: "@redis/search@npm:5.1.1"
   peerDependencies:
-    "@redis/client": ^1.0.0
-  checksum: 9fda29abc339c72593f34a23f8023b715c1f8f3d73f7c59889af02f25589bac2ad57073ad08d0b8da42cd8c258665a7b38d39e761e92945cc27aca651c8a93a5
+    "@redis/client": ^5.1.1
+  checksum: 6626955a5697175e25d2578063184219bb2d8ba5f6d71e95a4b8718fa1fefbe7563704b6556dfaf56d6c48195cc72899a0ea41f536bc047f91594c7ff0a76857
   languageName: node
   linkType: hard
 
-"@redis/search@npm:1.1.6":
-  version: 1.1.6
-  resolution: "@redis/search@npm:1.1.6"
+"@redis/time-series@npm:5.1.1":
+  version: 5.1.1
+  resolution: "@redis/time-series@npm:5.1.1"
   peerDependencies:
-    "@redis/client": ^1.0.0
-  checksum: 0d87e6a9e40e62e46064ccfccca9a5ba7ce608890740415008acb1e83a02690edf37ac1ee878bcc0702d30a2eeba7776e7b467b71f87d8e7b278f38637161e16
-  languageName: node
-  linkType: hard
-
-"@redis/time-series@npm:1.0.5":
-  version: 1.0.5
-  resolution: "@redis/time-series@npm:1.0.5"
-  peerDependencies:
-    "@redis/client": ^1.0.0
-  checksum: 6bbdb0b793dcbd13518aa60a09a980f953554e4c745bfacc1611baa8098f360e0378e8ee6b7faf600a67f1de83f4b68bbec6f95a0740faee6164c14be3a30752
+    "@redis/client": ^5.1.1
+  checksum: 94de04e8a391ba867d7b363d6c5d4be5734160d39d2037d5064968a2d0f8a9a43c250c59528b8b470f612275fe757b92b4dbf99468b6e135eaf071f1a5cc3190
   languageName: node
   linkType: hard
 
@@ -5265,7 +5254,7 @@ __metadata:
     oauth: ^0.10.0
     prisma: ^4.16.0
     rate-limiter-flexible: ^5.0.3
-    redis: ^4.6.8
+    redis: ^5.1.1
     svix: ^1.14.0
     ts-jest: ^29.1.2
     ts-node: ^10.9.1
@@ -17216,13 +17205,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"generic-pool@npm:3.9.0":
-  version: 3.9.0
-  resolution: "generic-pool@npm:3.9.0"
-  checksum: 3d89e9b2018d2e3bbf44fec78c76b2b7d56d6a484237aa9daf6ff6eedb14b0899dadd703b5d810219baab2eb28e5128fb18b29e91e602deb2eccac14492d8ca8
-  languageName: node
-  linkType: hard
-
 "gensync@npm:^1.0.0-beta.1, gensync@npm:^1.0.0-beta.2":
   version: 1.0.0-beta.2
   resolution: "gensync@npm:1.0.0-beta.2"
@@ -25653,17 +25635,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"redis@npm:^4.6.8":
-  version: 4.6.15
-  resolution: "redis@npm:4.6.15"
+"redis@npm:^5.1.1":
+  version: 5.1.1
+  resolution: "redis@npm:5.1.1"
   dependencies:
-    "@redis/bloom": 1.2.0
-    "@redis/client": 1.5.17
-    "@redis/graph": 1.1.1
-    "@redis/json": 1.0.6
-    "@redis/search": 1.1.6
-    "@redis/time-series": 1.0.5
-  checksum: c797b6216270d25d93a8a99d040e0ae738cf8b2df0a6a5dab8a280ea4fb36ae451098c2dc6c110baddbe79b77495f6ad475b42fe13ed6d435f0ce7bea23ac310
+    "@redis/bloom": 5.1.1
+    "@redis/client": 5.1.1
+    "@redis/json": 5.1.1
+    "@redis/search": 5.1.1
+    "@redis/time-series": 5.1.1
+  checksum: 99d33a2430e3b8b3f136a90bcd4723a2e154be26217fcbdc05f4bea77bc868365e1b62030de78f38ab5e4d0c417f136a1a6116a2352ced39ec482260edfd6f72
   languageName: node
   linkType: hard
 
@@ -31102,13 +31083,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yallist@npm:4.0.0, yallist@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "yallist@npm:4.0.0"
-  checksum: 343617202af32df2a15a3be36a5a8c0c8545208f3d3dfbc6bb7c3e3b7e8c6f8e7485432e4f3b88da3031a6e20afa7c711eded32ddfb122896ac5d914e75848d5
-  languageName: node
-  linkType: hard
-
 "yallist@npm:^2.1.2":
   version: 2.1.2
   resolution: "yallist@npm:2.1.2"
@@ -31120,6 +31094,13 @@ __metadata:
   version: 3.1.1
   resolution: "yallist@npm:3.1.1"
   checksum: 48f7bb00dc19fc635a13a39fe547f527b10c9290e7b3e836b9a8f1ca04d4d342e85714416b3c2ab74949c9c66f9cebb0473e6bc353b79035356103b47641285d
+  languageName: node
+  linkType: hard
+
+"yallist@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "yallist@npm:4.0.0"
+  checksum: 343617202af32df2a15a3be36a5a8c0c8545208f3d3dfbc6bb7c3e3b7e8c6f8e7485432e4f3b88da3031a6e20afa7c711eded32ddfb122896ac5d914e75848d5
   languageName: node
   linkType: hard
 
